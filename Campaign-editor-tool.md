@@ -17,6 +17,7 @@ The name of the campaign displayed in the game
 The description of the campaign (keep it short as the text can get hidden if it gets too big)
 - **Campaign logo**<br>
 The path to a png file representing the campaign logo
+**NOTE:** the path must be relative to your pak file (saved campaign file)
 - **Authors**<br>
 List of everyone who was involved in the creation of the campaign<br>
 **NOTE:** To add multiple authors, separate their names using a semi-column `;`
