@@ -1,27 +1,63 @@
-# Creating a campaign
-## Step 1: Installing the editor tool
-First, download the campaign editor (download it [here](https://github.com/REHERC/CustomCampaign/releases/latest))
+# 1 - Creating a campaign
+## 1 A - Installing the editor tool
+Download the campaign editor (download it from [here](https://github.com/REHERC/CustomCampaign/releases/latest)).
 
-## Step 2: Creating the campaign
+Then open the executable file (windows only, sorry for mac/linux users).
+
+## 1 B - Creating the campaign
 The software should look something like this when opened:
 
 ![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Editor%2001.png?raw=true)
 
 The editor is divided in two major parts: the settings tab and the levels tab.
 
-### Using the settings tab
+### 1 B.1 - The settings tab
 The settings tab allows you to modify basic campaign infos:
 - **Campaign name**<br>
-The name of the campaign displayed in the game
+The name of the campaign displayed in the game.
 - **Campaign description**<br>
-The description of the campaign (keep it short as the text can get hidden if it gets too big)
+The description of the campaign (keep it short as the text can get hidden if it gets too big).
 - **Campaign logo**<br>
-The path to a png file representing the campaign logo
-**NOTE:** the path must be relative to your pak file (saved campaign file)
+The path to a png file representing the campaign logo.<br>
+**NOTE:** the path must be relative to your pak file and can include sub directories (saved campaign file).
 - **Authors**<br>
-List of everyone who was involved in the creation of the campaign<br>
-**NOTE:** To add multiple authors, separate their names using a semi-column `;`
+List of everyone who was involved in the creation of the campaign.<br>
+**NOTE:** To add multiple authors, separate their names using a semi-column `;`.
 
-### Using the levels tab
+### 1 B.2 - The levels tab (1/2)
+Having a campaign with a name and a description is fine but adding levels to it is better.
 
-# Exporting the campaign
+Once in the <u>levels tab</u>, right-click in the list and click **Add**.
+![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Editor%2005.png?raw=true)
+
+You should see a new window appear called "*Custom Campaign SDK - Add a level*".
+
+### 1 B.3 - Adding a level
+![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Add%20level%2001.PNG?raw=true)
+
+The levels window is used to add a level to the campaign playlist (be careful, you can't have duplicates).
+- **Level file**<br>
+The path to the level file.<br>
+**NOTE:** the path must be relative to your pak file and can include sub directories (saved campaign file) and end with the file extension `.bytes` (otherwise, the **OK** button will be grayed out).
+- **Level name**<br>
+The level name displayed when the level starts.
+- **Level sector name**<br>
+The sector name displayed when the level starts (Example: `- SECTOR 17 -`).<br>
+**NOTE:** you can write anything here. you're not limited to sector names !
+- **Loading background**<br>
+The background used when loading the level (Like for *Lost to Echoes* levels).<br>
+**NOTE:** you can leave this field blank to use the default backgrounds.
+
+<br>
+
+Example of a valid level entry:
+
+![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Add%20level%2002.PNG?raw=true)
+
+### 1 B.4 - The levels tab (2/2)
+
+Once you have added multiple levels, you can reorganize them by clicking and dragging an item on top of another (you should see a line where the item will be moved).
+
+You can edit a level entry at any moment by right-clicking on an item and then click **Edit** or by double-clicking on an item. From there you can follow the steps described in **[1 B.3 - Adding a level](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor-tool#adding-a-level)**
+
+# 2 - Exporting the campaign
