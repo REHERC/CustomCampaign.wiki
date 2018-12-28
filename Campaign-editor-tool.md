@@ -24,6 +24,11 @@ The path to a png file representing the campaign logo.<br>
 List of everyone who was involved in the creation of the campaign.<br>
 **NOTE:** To add multiple authors, separate their names using a semi-column `;`.
 
+<br>
+
+Example:<br>
+![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Editor%2004.png?raw=true)
+
 ### 1 B.2 - The levels tab (1/2)
 Having a campaign with a name and a description is fine but adding levels to it is better.
 
@@ -35,7 +40,7 @@ You should see a new window appear called "*Custom Campaign SDK - Add a level*".
 ### 1 B.3 - Adding a level
 ![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Add%20level%2001.PNG?raw=true)
 
-The levels window is used to add a level to the campaign playlist (be careful, you can't have duplicates).
+The levels window is used to add a level to the campaign playlist (be careful: the game doesn't allow duplicates).
 - **Level file**<br>
 The path to the level file.<br>
 **NOTE:** the path must be relative to your pak file and can include sub directories (saved campaign file) and end with the file extension `.bytes` (otherwise, the **OK** button will be grayed out).
@@ -50,8 +55,7 @@ The background used when loading the level (Like for *Lost to Echoes* levels).<b
 
 <br>
 
-Example of a valid level entry (the only required field is the level file):
-
+Example:<br>
 ![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Add%20level%2002.PNG?raw=true)
 
 ### 1 B.4 - The levels tab (2/2)
@@ -63,5 +67,8 @@ You can <u>edit a level entry</u> at any moment by right-clicking on an item and
 You can <u>remove a level entry</u> by right-clicking on an item and then select **Remove**.<br>
 This action can't be undone (unless you re-open the file without saving but you will lose any unsaved changes)
 **NOTE:** This action won't erase any file on your disk and will only remove the item from the level playlist.<br>
+
+Example:<br>
+![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Editor%2006.png?raw=true)
 
 # 2 - Exporting the campaign
