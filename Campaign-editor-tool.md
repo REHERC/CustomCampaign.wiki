@@ -50,14 +50,18 @@ The background used when loading the level (Like for *Lost to Echoes* levels).<b
 
 <br>
 
-Example of a valid level entry:
+Example of a valid level entry (the only required field is the level file):
 
 ![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Add%20level%2002.PNG?raw=true)
 
 ### 1 B.4 - The levels tab (2/2)
 
-Once you have added multiple levels, you can reorganize them by clicking and dragging an item on top of another (you should see a line where the item will be moved).
+Once you have added multiple levels, you can <u>reorganize entries</u> by clicking and dragging an item on top of another (you should see a line where the item will be moved).
 
-You can edit a level entry at any moment by right-clicking on an item and then click **Edit** or by double-clicking on an item. From there you can follow the steps described in **[1 B.3 - Adding a level](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor-tool#1-b3---adding-a-level)**
+You can <u>edit a level entry</u> at any moment by right-clicking on an item and then select **Edit** or by double-clicking on an item. From there you can follow the steps described in **[1 B.3 - Adding a level](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor-tool#1-b3---adding-a-level)**
+
+You can <u>remove a level entry</u> by right-clicking on an item and then select **Remove**.<br>
+This action can't be undone (unless you re-open the file without saving but you will lose any unsaved changes)
+**NOTE:** This action won't erase any file on your disk and will only remove the item from the level playlist.<br>
 
 # 2 - Exporting the campaign
