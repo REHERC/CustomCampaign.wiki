@@ -65,7 +65,7 @@ Example:<br>
 
 Once you have added multiple levels, you can <u>reorganize entries</u> by clicking and dragging an item on top of another (you should see a line where the item will be moved).
 
-You can <u>edit a level entry</u> at any moment by right-clicking on an item and then select **Edit** or by double-clicking on an item. From there you can follow the steps described in **[1 B.3 - Adding a level](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor-tool#1-b3---adding-a-level)**
+You can <u>edit a level entry</u> at any moment by right-clicking on an item and then select **Edit** or by double-clicking on an item. From there you can follow the steps described in **[1 B.3 - Adding a level](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor#1-b3---adding-a-level)**
 
 You can <u>remove a level entry</u> by right-clicking on an item and then select **Remove**.<br>
 This action can't be undone (unless you re-open the file without saving but you will lose any unsaved changes)
@@ -89,7 +89,7 @@ After selecting your pak file, the packager window should open and search for er
 
 If you don't see any line hilighted in red. That means you can click on **Export as ZIP file** and save your campaign to your disk.
 
-If files are missing, refer to **[2 B - Missing files](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor-tool##2-b---missing-files)**
+If files are missing, refer to **[2 B - Missing files](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor##2-b---missing-files)**
 
 ## 2 B - Missing files
 
