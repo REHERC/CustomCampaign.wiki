@@ -98,18 +98,17 @@ If the packager window indicates missing files when exporting, that means that e
 Example:<br>
 ![Campaign packager](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Packager%2002.PNG?raw=true)
 
-In this example, the `Images/Campaign.png` file is missing.
-
 How to fix it:
 
-Let's say your pak file is saved in `C:\Campaigns\Campaign.pak`
+In this example, the `Images/Campaign.png` file is missing.
 
-Your folder structure should look like that:
+Let's say your pak file is saved in `C:\Campaigns\Campaign.pak`.<br>
+Then the folder structure should look like that:
 
 ```plaintext
 C:/
 | Campaigns/
-  | Campaign.pak
+  | Campaign.pak (your pak file)
   | Images/
     | Campaign.png (the missing file)
     | Loading.01.png
@@ -121,4 +120,6 @@ C:/
     | 02.bytes.png
 ```
 
-Using this representation of the folder structure, you can see that the `Campaign.png` file should be placed under `C:\Campaigns\Images`
+Using this representation of the folder structure, you can see that the `Campaign.png` file should be placed under `C:\Campaigns\Images`.
+
+When you are done, click **Refresh** to update the list.
