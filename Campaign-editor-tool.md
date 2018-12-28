@@ -86,3 +86,7 @@ You will then be prompted to open a pak file. If you want to pack the campaign y
 
 After selecting your pak file, the packager window should open and search for errors (missing files).<br>
 ![Campaign packager](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Packager%2001.PNG?raw=true)
+
+If you don't see any line hilighted in red. That means you can click on **Export as ZIP file** and save your campaign to your disk.
+
+If files are missing, refer to 
