@@ -5,6 +5,9 @@ Download the campaign editor (download it from [here](https://github.com/REHERC/
 Then open the executable file (windows only, sorry for mac/linux users).
 
 ## 1 B - Creating the campaign
+In this first part, we're going to see how to modify the campaign informations like name, description, levels, etc ...
+
+### 1 B.0 - The editor tool
 The software should look something like this when opened:
 
 ![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Editor%2001.png?raw=true)
@@ -72,3 +75,14 @@ Example:<br>
 ![Campaign editor](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Editor%2006.png?raw=true)
 
 # 2 - Exporting the campaign
+
+In this second part, we're going to see how to package everything needed for the campaign to work in a zip file (easy to share).
+
+## 2 A Opening the packager and exporting as a zip archive
+
+To open the packager window, click on **Pack files** in the toolbar.<br>
+![Pack files](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Pack%20files.png?raw=true)<br>
+You will then be prompted to open a pak file. If you want to pack the campaign you're editing make sure you save the file before you re-open it in the packager.
+
+After selecting your pak file, the packager window should open and search for errors (missing files).<br>
+![Campaign packager](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Packager%2001.PNG?raw=true)
