@@ -78,7 +78,7 @@ Example:<br>
 
 In this second part, we're going to see how to package everything needed for the campaign to work in a zip file (easy to share).
 
-## 2 A Opening the packager and exporting as a zip archive
+## 2 A - Opening the packager and exporting as a zip archive
 
 To open the packager window, click on **Pack files** in the toolbar.<br>
 ![Pack files](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Pack%20files.png?raw=true)<br>
@@ -89,4 +89,36 @@ After selecting your pak file, the packager window should open and search for er
 
 If you don't see any line hilighted in red. That means you can click on **Export as ZIP file** and save your campaign to your disk.
 
-If files are missing, refer to 
+If files are missing, refer to **[2 B - Missing files](https://github.com/REHERC/CustomCampaign/wiki/Campaign-editor-tool##2-b---missing-files)**
+
+## 2 B - Missing files
+
+If the packager window indicates missing files when exporting, that means that either you saved your pak file in the wrong directory or you haven't included the files in its directory.
+
+Example:<br>
+![Campaign packager](https://github.com/REHERC/CustomCampaign/blob/master/Wiki/Images/Packager%2002.PNG?raw=true)
+
+In this example, the `Images/Campaign.png` file is missing.
+
+How to fix it:
+
+Let's say your pak file is saved in `C:\Campaigns\Campaign.pak`
+
+Your folder structure should look like that:
+
+```plaintext
+C:/
+| Campaigns/
+  | Campaign.pak
+  | Images/
+    | Campaign.png (the missing file)
+    | Loading.01.png
+    | Loading.02.png
+  | Levels/
+    | 01.bytes
+    | 01.bytes.png
+    | 02.bytes
+    | 02.bytes.png
+```
+
+Using this representation of the folder structure, you can see that the `Campaign.png` file should be placed under `C:\Campaigns\Images`
