@@ -76,7 +76,7 @@ Example:<br>
 
 # 2 - Exporting the campaign
 
-In this second part, we're going to see how to package everything needed for the campaign to work in a zip file (easy to share).
+In this second part, we're going to see how to package everything needed for the campaign to work into a zip file (easy to share).
 
 ## 2 A - Opening the packager and exporting as a zip archive
 
