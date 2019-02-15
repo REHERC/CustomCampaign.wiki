@@ -3,6 +3,7 @@
 Download the campaign editor (download it from [here](https://github.com/REHERC/CustomCampaign/releases/latest)).
 
 Then open the executable file (windows only, sorry for mac/linux users).
+You can find the editor under `{PLUGIN DIRECTORY}\Data\Campaign Editor.exe`
 
 ## 1 B - Creating the campaign
 In this first part, we're going to see how to modify the campaign informations like name, description, levels, etc ...
